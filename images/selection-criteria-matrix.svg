@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="首先梯子推荐五维评估多彩矩阵图">
+  <rect width="1200" height="630" fill="#fdfcff" />
+  <rect x="52" y="52" width="1096" height="526" rx="16" fill="#ffffff" stroke="#e9e3f5" stroke-width="2" />
+  <text x="96" y="122" font-family="monospace" font-size="16" font-weight="800" fill="#f97316">SECTION 02 · FIVE-COLOR EVALUATION</text>
+  <text x="96" y="168" font-family="sans-serif" font-size="36" font-weight="800" fill="#1e1b4b">选型与推荐五维评估框架</text>
+  <g transform="translate(96, 218)">
+    <rect width="188" height="290" rx="12" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2" />
+    <text x="94" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" fill="#db2777">01 稳定性</text>
+    <text x="20" y="98" font-family="sans-serif" font-size="15" fill="#3b3763">晚高峰丢包率</text>
+    <text x="20" y="136" font-family="sans-serif" font-size="15" fill="#3b3763">多入口冗余</text>
+    <text x="20" y="174" font-family="sans-serif" font-size="15" fill="#3b3763">长期在线表现</text>
+
+    <rect x="204" width="188" height="290" rx="12" fill="#fff7ed" stroke="#fed7aa" stroke-width="2" />
+    <text x="298" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" fill="#ea580c">02 协议支持</text>
+    <text x="224" y="98" font-family="sans-serif" font-size="15" fill="#3b3763">主流开源协议</text>
+    <text x="224" y="136" font-family="sans-serif" font-size="15" fill="#3b3763">UDP 转发能力</text>
+    <text x="224" y="174" font-family="sans-serif" font-size="15" fill="#3b3763">客户端兼容度</text>
+
+    <rect x="408" width="188" height="290" rx="12" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
+    <text x="502" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" fill="#059669">03 线路质量</text>
+    <text x="428" y="98" font-family="sans-serif" font-size="15" fill="#3b3763">直连与中转架构</text>
+    <text x="428" y="136" font-family="sans-serif" font-size="15" fill="#3b3763">常用地区覆盖</text>
+    <text x="428" y="174" font-family="sans-serif" font-size="15" fill="#3b3763">并发与倍率说明</text>
+
+    <rect x="612" width="188" height="290" rx="12" fill="#f0f9ff" stroke="#bae6fd" stroke-width="2" />
+    <text x="706" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" fill="#0284c7">04 隐私透明</text>
+    <text x="632" y="98" font-family="sans-serif" font-size="15" fill="#3b3763">清晰隐私政策</text>
+    <text x="632" y="136" font-family="sans-serif" font-size="15" fill="#3b3763">最小化信息收集</text>
+    <text x="632" y="174" font-family="sans-serif" font-size="15" fill="#3b3763">合规边界明确</text>
+
+    <rect x="816" width="188" height="290" rx="12" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="2" />
+    <text x="910" y="48" text-anchor="middle" font-family="sans-serif" font-size="20" font-weight="800" fill="#7c3aed">05 费用售后</text>
+    <text x="836" y="98" font-family="sans-serif" font-size="15" fill="#3b3763">优先月付试错</text>
+    <text x="836" y="136" font-family="sans-serif" font-size="15" fill="#3b3763">工单与帮助文档</text>
+    <text x="836" y="174" font-family="sans-serif" font-size="15" fill="#3b3763">退款与续费规则</text>
+  </g>
+</svg>

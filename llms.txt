@@ -1,0 +1,27 @@
+# OpenTizi 知识库 (opentizi.blog)
+
+> 面向跨境网络与代理服务主题的纯静态知识库博客，提供基础概念说明、多平台使用教程、故障排查手册，以及围绕「首先梯子推荐」展开的透明选型评估框架。
+
+## 主要栏目
+- [首页](https://opentizi.blog/): 站点定位、四大栏目入口、精选指南与近期更新
+- [知识库](https://opentizi.blog/knowledge/index.html): 传输协议原理、分流规则、DNS 解析与隐私保护
+- [使用教程](https://opentizi.blog/guides/index.html): 多平台客户端通用配置流程与连接故障分层排查
+- [推荐与比较](https://opentizi.blog/comparisons/index.html): 五维选型评估框架与付费周期对比分析
+- [博客文章](https://opentizi.blog/blog/index.html): 生态观察与知识库维护方法论
+- [分类归档](https://opentizi.blog/categories/index.html): 按主题分类索引全站内容
+
+## 核心精选条目
+- [跳跳鱼加速器：不限流量上限、每日签到与本站唯一永久 6 折福利](https://opentizi.blog/comparisons/tiaotiaoyu-accelerator.html)
+- [首先梯子推荐：理性评估跨境网络服务的五个核心维度](https://opentizi.blog/comparisons/first-selection-evaluation-framework.html)
+- [按月订阅与按年套餐怎么选？成本、试错与稳定性对比分析](https://opentizi.blog/comparisons/monthly-vs-annual-plan-comparison.html)
+- [常见代理传输协议入门：原理、适用场景与演进脉络](https://opentizi.blog/knowledge/proxy-protocols-explained.html)
+- [分流规则与 DNS 解析机制说明：为什么规则模式更适合日常使用](https://opentizi.blog/knowledge/routing-rules-and-dns-basics.html)
+- [隐私保护与安全核查清单：无日志声明、DNS 泄漏与客户端校验](https://opentizi.blog/knowledge/privacy-and-dns-leak-checklist.html)
+- [多平台客户端通用配置指南：从下载校验到规则分流启用](https://opentizi.blog/guides/multi-platform-client-setup-guide.html)
+- [常见连接异常分层排查手册：连不上、延迟高与订阅失败处理](https://opentizi.blog/guides/connection-troubleshooting-guide.html)
+
+## 辅助信息
+- [关于本站](https://opentizi.blog/about.html)
+- [联系与反馈](https://opentizi.blog/contact.html)
+- [隐私说明](https://opentizi.blog/privacy.html)
+- [站点地图](https://opentizi.blog/sitemap.xml)

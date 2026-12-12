@@ -1,0 +1,593 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>OpenTizi 知识库 — 概念说明、使用教程与首先梯子推荐评估手册</title>
+    <meta name="description" content="OpenTizi 知识库（opentizi.blog）围绕跨境网络服务整理概念说明、选型比较、使用教程与常见问题，帮助读者做好首先梯子推荐与日常使用决策。" />
+    <link rel="canonical" href="https://opentizi.blog/" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="OpenTizi 知识库" />
+    <meta property="og:title" content="OpenTizi 知识库 — 概念说明、使用教程与首先梯子推荐评估手册" />
+    <meta property="og:description" content="OpenTizi 知识库（opentizi.blog）围绕跨境网络服务整理概念说明、选型比较、使用教程与常见问题，帮助读者做好首先梯子推荐与日常使用决策。" />
+    <meta property="og:url" content="https://opentizi.blog/" />
+    <meta property="og:image" content="https://opentizi.blog/images/opentizi-og-default.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"OpenTizi 知识库","alternateName":"opentizi.blog","url":"https://opentizi.blog/","inLanguage":"zh-CN","potentialAction":{"@type":"SearchAction","target":"https://opentizi.blog/search.html?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"OpenTizi 知识库","url":"https://opentizi.blog/","logo":"https://opentizi.blog/favicon.svg","email":"contact@opentizi.blog"}</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转到主要内容</a>
+    <div class="app-shell">
+      <aside class="left-rail" aria-label="侧边知识库导航">
+        
+    <a class="rail-brand" href="index.html" aria-label="OpenTizi 知识库首页">
+      <img src="favicon.svg" alt="" width="30" height="30" />
+      <span class="rail-brand-text">
+        <span class="rail-brand-name">OpenTizi 知识库</span>
+        <span class="rail-brand-domain">opentizi.blog</span>
+      </span>
+    </a>
+
+    <a class="rail-search-link" href="search.html">
+      <span>站内搜索 304 篇文档...</span>
+      <span class="rail-search-kbd">检索</span>
+    </a>
+
+    <nav class="rail-nav" aria-label="知识库目录树">
+      <div>
+        <p class="rail-group-title">概览</p>
+        <ul class="rail-list">
+          <li><a class="rail-link is-active" href="index.html"><span>首页概览</span></a></li>
+          <li><a class="rail-link" href="categories/index.html"><span>全部分类归档</span><span class="rail-count">6</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">推荐与比较</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="comparisons/index.html"><span>16 款品牌对比</span><span class="rail-count">16</span></a></li>
+          <li><a class="rail-link rail-sub" href="comparisons/first-selection-evaluation-framework.html">首先梯子推荐五维框架</a></li>
+          <li><a class="rail-link rail-sub" href="comparisons/monthly-vs-annual-plan-comparison.html">月付 vs 年付套餐对比</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">知识库</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="knowledge/index.html"><span>知识库总览</span><span class="rail-count">3</span></a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/proxy-protocols-explained.html">代理传输协议入门</a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 机制</a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">使用教程</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="guides/index.html"><span>全部使用教程</span><span class="rail-count">102</span></a></li>
+          <li><a class="rail-link rail-sub" href="guides/multi-platform-client-setup-guide.html">多平台客户端配置</a></li>
+          <li><a class="rail-link rail-sub" href="guides/connection-troubleshooting-guide.html">连接异常分层排查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">博客与站点</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="blog/index.html"><span>全部知识文章</span><span class="rail-count">181</span></a></li>
+          <li><a class="rail-link" href="about.html"><span>关于本站</span></a></li>
+          <li><a class="rail-link" href="contact.html"><span>联系与反馈</span></a></li>
+          <li><a class="rail-link" href="privacy.html"><span>隐私说明</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <details class="mobile-drawer">
+              <summary aria-label="打开知识库导航菜单">☰ 目录</summary>
+              <div class="mobile-drawer-panel">
+                
+    <a class="rail-brand" href="index.html" aria-label="OpenTizi 知识库首页">
+      <img src="favicon.svg" alt="" width="30" height="30" />
+      <span class="rail-brand-text">
+        <span class="rail-brand-name">OpenTizi 知识库</span>
+        <span class="rail-brand-domain">opentizi.blog</span>
+      </span>
+    </a>
+
+    <a class="rail-search-link" href="search.html">
+      <span>站内搜索文档...</span>
+      <span class="rail-search-kbd">检索</span>
+    </a>
+
+    <nav class="rail-nav" aria-label="知识库目录树">
+      <div>
+        <p class="rail-group-title">概览</p>
+        <ul class="rail-list">
+          <li><a class="rail-link is-active" href="index.html"><span>首页概览</span></a></li>
+          <li><a class="rail-link" href="categories/index.html"><span>全部分类归档</span><span class="rail-count">6</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">推荐与比较</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="comparisons/index.html"><span>推荐与比较总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="comparisons/first-selection-evaluation-framework.html">首先梯子推荐五维框架</a></li>
+          <li><a class="rail-link rail-sub" href="comparisons/monthly-vs-annual-plan-comparison.html">月付 vs 年付套餐对比</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">知识库</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="knowledge/index.html"><span>知识库总览</span><span class="rail-count">3</span></a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/proxy-protocols-explained.html">代理传输协议入门</a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 机制</a></li>
+          <li><a class="rail-link rail-sub" href="knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">使用教程</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="guides/index.html"><span>使用教程总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="guides/multi-platform-client-setup-guide.html">多平台客户端配置</a></li>
+          <li><a class="rail-link rail-sub" href="guides/connection-troubleshooting-guide.html">连接异常分层排查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">博客与站点</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="blog/index.html"><span>博客与全站时间线</span><span class="rail-count">8</span></a></li>
+          <li><a class="rail-link" href="about.html"><span>关于本站</span></a></li>
+          <li><a class="rail-link" href="contact.html"><span>联系与反馈</span></a></li>
+          <li><a class="rail-link" href="privacy.html"><span>隐私说明</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  
+              </div>
+            </details>
+            <nav class="breadcrumbs" aria-label="面包屑导航">
+              <ol><li><span aria-current="page">OpenTizi 知识库首页</span></li></ol>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <details class="contact-popover">
+              <summary class="contact-trigger" aria-label="展开官方联络方式">✉ 联络我们</summary>
+              <div class="contact-panel" role="dialog" aria-label="官方联络方式">
+                <div class="contact-panel-head">
+                  <p class="contact-panel-title">官方联络与商务合作</p>
+                  <p class="contact-panel-sub">品牌收录评测 · 渠道商务合作 · 数据勘误与读者咨询，通常 24 小时内回复。</p>
+                </div>
+                <div class="contact-channels">
+                  <a class="contact-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com">
+                    <span class="contact-btn-info">
+                      <span class="contact-btn-label">Gmail 官方邮箱</span>
+                      <span class="contact-btn-val">xintangtang888@gmail.com</span>
+                    </span>
+                    <span class="contact-btn-go">发邮件 →</span>
+                  </a>
+                  <a class="contact-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-btn-info">
+                      <span class="contact-btn-label">Telegram 即时沟通</span>
+                      <span class="contact-btn-val">@xintangtang</span>
+                    </span>
+                    <span class="contact-btn-go">去对话 →</span>
+                  </a>
+                </div>
+                <div class="contact-panel-foot">
+                  <span>OpenTizi 知识库编辑组</span>
+                  <a href="contact.html">完整联络说明 →</a>
+                </div>
+              </div>
+            </details>
+            <form class="topbar-search" action="search.html" method="get" role="search">
+            <label for="top-q" class="skip-link">站内搜索</label>
+            <input id="top-q" type="search" name="q" placeholder="搜索协议、分流、首先梯子推荐..." />
+            <button type="submit">检索</button>
+          </form>
+          </div>
+        </header>
+
+        <main id="main-content" class="page-main">
+          <nav class="quick-jump-bar" aria-label="全站快捷直达">
+            <a class="jump-pill" href="index.html">🏠 首页总览</a>
+            <a class="jump-pill" href="comparisons/index.html">🏆 16 款品牌对比</a>
+            <a class="jump-pill" href="comparisons/breezenet.html">⚡ 品牌深度评测</a>
+            <a class="jump-pill" href="guides/index.html">🛠 102 篇使用教程</a>
+            <a class="jump-pill" href="blog/index.html">📚 181 篇专题文章</a>
+            <a class="jump-pill" href="knowledge/index.html">📖 知识库原理</a>
+            <a class="jump-pill" href="categories/index.html">🗂 6 大分类归档</a>
+            <a class="jump-pill" href="search.html">🔍 站内秒搜</a>
+          </nav>
+
+          
+      <section class="masthead" aria-labelledby="hero-h1">
+        <div>
+          <span class="kicker">OPENTIZI DOCS · 知识库博客</span>
+          <h1 id="hero-h1">先看懂协议原理与评估框架，再做好首先梯子推荐与日常配置</h1>
+          <p class="lead">OpenTizi 知识库（opentizi.blog）以文档化结构系统整理代理协议原理、五维选型对比、多平台配置手册与四层排障清单，帮助读者避开信息噪音，按真实使用场景做出稳妥决策。</p>
+          <div class="action-row">
+            <a class="btn btn-primary" href="comparisons/first-selection-evaluation-framework.html">阅读首先梯子推荐五维框架</a>
+            <a class="btn btn-outline" href="knowledge/index.html">浏览知识库条目</a>
+            <a class="btn btn-outline" href="search.html">全文检索</a>
+          </div>
+        </div>
+        <figure class="figure-frame">
+          <img src="images/opentizi-og-default.svg" alt="OpenTizi 知识库文档框架总览图" width="1200" height="630" />
+          <figcaption>左侧目录树随时直达四大核心栏目与全部专题文章。</figcaption>
+        </figure>
+      </section>
+
+      <section class="path-strip" aria-label="推荐阅读路径">
+        <div class="path-step">
+          <div class="path-num">STEP 01 · 建立认知</div>
+          <h2>先懂传输与分流原理</h2>
+          <p>花 10 分钟理清加密传输协议、规则分流与 DNS 解析机制，避免盲目配置。</p>
+          <a href="knowledge/proxy-protocols-explained.html">从代理协议入门开始 →</a>
+        </div>
+        <div class="path-step">
+          <div class="path-num">STEP 02 · 理性选型</div>
+          <h2>对照五维框架与周期</h2>
+          <p>围绕稳定性、协议、线路、隐私与费用结构，做好首先梯子推荐与月付试错决策。</p>
+          <a href="comparisons/first-selection-evaluation-framework.html">查看五维评估矩阵 →</a>
+        </div>
+        <div class="path-step">
+          <div class="path-num">STEP 03 · 落地排障</div>
+          <h2>多端配置与四层排障</h2>
+          <p>按通用四步法完成桌面端与移动端初始化，遇异常按四层清单快速定位。</p>
+          <a href="guides/multi-platform-client-setup-guide.html">进入多平台配置指南 →</a>
+        </div>
+      </section>
+
+      
+      <section class="section-block" aria-labelledby="brands-h2">
+        <div class="section-head">
+          <h2 id="brands-h2">首先梯子推荐：16 款服务价格与流量一览</h2>
+          <a href="comparisons/index.html">查看完整选型说明 →</a>
+        </div>
+        
+    <div class="brand-table-wrap" id="home-brands-table">
+      <table class="brand-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>品牌名称</th>
+            <th>起步价格</th>
+            <th>入门流量</th>
+            <th>折合均价</th>
+            <th>线路架构</th>
+            <th>适用场景</th>
+            <th>官网直达</th>
+          </tr>
+        </thead>
+        <tbody>
+      <tr>
+        <td><span class="brand-rank">1</span></td>
+        <td class="brand-name"><a href="comparisons/breezenet.html">微风网络 Breezenet</a></td>
+        <td><span class="price-tag">¥8/月起</span></td>
+        <td><span class="traffic-tag">200 GB/月</span></td>
+        <td>¥0.04/GB</td>
+        <td><span class="badge badge-muted">IEPL/IPLC 专线</span></td>
+        <td>高性价比入门首选、高清流媒体与日常工具</td>
+        <td><a class="brand-btn" href="https://edp01.breezenetaff.com/#/?code=h4GlIXwC" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">2</span></td>
+        <td class="brand-name"><a href="comparisons/muguang.html">暮光网络</a></td>
+        <td><span class="price-tag">¥20/月起</span></td>
+        <td><span class="traffic-tag">120 GB/月</span></td>
+        <td>¥0.167/GB</td>
+        <td><span class="badge badge-muted">专线节点（VLESS）</span></td>
+        <td>多设备家庭、4K 视频与日常办公</td>
+        <td><a class="brand-btn" href="https://varnexa.twilightaff.com/#/?code=8EtJCnBT" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">3</span></td>
+        <td class="brand-name"><a href="comparisons/feimaoyun.html">飞猫云</a></td>
+        <td><span class="price-tag">¥7/月起</span></td>
+        <td><span class="traffic-tag">150 GB/月</span></td>
+        <td>¥0.047/GB</td>
+        <td><span class="badge badge-muted">IEPL/IPLC + 优质中转</span></td>
+        <td>学生党、新手入门与日常高频浏览</td>
+        <td><a class="brand-btn" href="https://flycat1.flycatvipaff.cc/#/?code=MlwqPqcx" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">4</span></td>
+        <td class="brand-name"><a href="comparisons/dalaocloud.html">大佬云</a></td>
+        <td><span class="price-tag">¥18/月起</span></td>
+        <td><span class="traffic-tag">180 GB/月</span></td>
+        <td>¥0.10/GB</td>
+        <td><span class="badge badge-muted">优质骨干中转 / 专线</span></td>
+        <td>跨境办公团队、高码率视频与外服加速</td>
+        <td><a class="brand-btn" href="https://a01vipaff.dalaoyunaff.com/#/?code=4hCcAB8H" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">5</span></td>
+        <td class="brand-name"><a href="comparisons/wuyou.html">无忧</a></td>
+        <td><span class="price-tag">¥19/月起</span></td>
+        <td><span class="traffic-tag">100 GB/月</span></td>
+        <td>¥0.19/GB</td>
+        <td><span class="badge badge-muted">IPLC 专线</span></td>
+        <td>20 元内追求专线稳定的轻中度办公学习</td>
+        <td><a class="brand-btn" href="https://wep01.worryfreeaff.com/#/?code=oGi9FQ0J" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">6</span></td>
+        <td class="brand-name"><a href="comparisons/lingmao.html">灵猫</a></td>
+        <td><span class="price-tag">¥25/月起</span></td>
+        <td><span class="traffic-tag">150 GB/月</span></td>
+        <td>¥0.167/GB</td>
+        <td><span class="badge badge-muted">IPLC 专线</span></td>
+        <td>注重晚高峰稳定的白领办公与 4K 流媒体</td>
+        <td><a class="brand-btn" href="https://vip02.civetaff.com/#/?code=SXY8qyrG" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">7</span></td>
+        <td class="brand-name"><a href="comparisons/flashleap.html">闪跃 FlashLeap</a></td>
+        <td><span class="price-tag">¥24/月起</span></td>
+        <td><span class="traffic-tag">150 GB/月</span></td>
+        <td>¥0.16/GB</td>
+        <td><span class="badge badge-muted">IPLC 纯专线</span></td>
+        <td>外服联机与对低延迟极度敏感用户</td>
+        <td><a class="brand-btn" href="https://vip02.flashleapaff.com/#/?code=8ZIV6HQ3" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">8</span></td>
+        <td class="brand-name"><a href="comparisons/firefly.html">萤火虫（Firefly）</a></td>
+        <td><span class="price-tag">¥8/月起</span></td>
+        <td><span class="traffic-tag">60 GB/月</span></td>
+        <td>¥0.133/GB</td>
+        <td><span class="badge badge-muted">优质线路</span></td>
+        <td>轻度资料检索、日常交流与低预算入门</td>
+        <td><a class="brand-btn" href="https://vip02.fireflyaff.com/#/?code=uTKLkAyC" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">9</span></td>
+        <td class="brand-name"><a href="comparisons/kuajiecloud.html">跨界</a></td>
+        <td><span class="price-tag">¥20/月起</span></td>
+        <td><span class="traffic-tag">120 GB/月</span></td>
+        <td>¥0.167/GB</td>
+        <td><span class="badge badge-muted">全专线架构</span></td>
+        <td>跨境电商、多任务跨设备办公</td>
+        <td><a class="brand-btn" href="https://vip02.kuajieaff.com/#/?code=gUdHVaoC" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">10</span></td>
+        <td class="brand-name"><a href="comparisons/yinxingren.html">隐形人</a></td>
+        <td><span class="price-tag">¥24/月起</span></td>
+        <td><span class="traffic-tag">144 GB/月</span></td>
+        <td>¥0.167/GB</td>
+        <td><span class="badge badge-muted">IEPL 纯专线</span></td>
+        <td>涉外团队办公、晚高峰零丢包重度用户</td>
+        <td><a class="brand-btn" href="https://varnexa.invisibleaff.com/#/?code=5BkMj6bD" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">11</span></td>
+        <td class="brand-name"><a href="comparisons/feiv.html">飞V</a></td>
+        <td><span class="price-tag">¥4.9/月起</span></td>
+        <td><span class="traffic-tag">100 GB/月</span></td>
+        <td>¥0.049/GB</td>
+        <td><span class="badge badge-muted">优化线路（支持不限时）</span></td>
+        <td>极低预算入门或主力之外的应急备用</td>
+        <td><a class="brand-btn" href="https://varnexa.flyvaff.com/#/?code=Ks7qO8qe" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">12</span></td>
+        <td class="brand-name"><a href="comparisons/laddercloud.html">梯子云 LadderCloud</a></td>
+        <td><span class="price-tag">¥25/月起</span></td>
+        <td><span class="traffic-tag">125 GB/月</span></td>
+        <td>¥0.20/GB</td>
+        <td><span class="badge badge-muted">优化中转 / 专线</span></td>
+        <td>大流量下载、多设备共享与音视频浏览</td>
+        <td><a class="brand-btn" href="https://varnexa.ladderaff.com/#/?code=eC6eLAbq" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">13</span></td>
+        <td class="brand-name"><a href="comparisons/wavenet.html">浪网 WaveNet</a></td>
+        <td><span class="price-tag">¥30/月起</span></td>
+        <td><span class="traffic-tag">150 GB/月</span></td>
+        <td>¥0.20/GB</td>
+        <td><span class="badge badge-muted">自研客户端优化线路</span></td>
+        <td>高码率视频与追求高品质自研客户端体验者</td>
+        <td><a class="brand-btn" href="https://varnexa.wavenetaff.com/#/?code=8fwQQBdy" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">14</span></td>
+        <td class="brand-name"><a href="comparisons/lingdongcloud.html">灵动云</a></td>
+        <td><span class="price-tag">¥20/月起</span></td>
+        <td><span class="traffic-tag">100 GB/月</span></td>
+        <td>¥0.20/GB</td>
+        <td><span class="badge badge-muted">优化节点</span></td>
+        <td>追求简单省心、流量均衡的日常办公用户</td>
+        <td><a class="brand-btn" href="https://varnexa.lingdongaff.com/#/?code=kd4yTgUr" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">15</span></td>
+        <td class="brand-name"><a href="comparisons/quanqiuyun.html">全球云</a></td>
+        <td><span class="price-tag">¥20/月起</span></td>
+        <td><span class="traffic-tag">120 GB/月</span></td>
+        <td>¥0.167/GB</td>
+        <td><span class="badge badge-muted">中转优化</span></td>
+        <td>中等流量需求的上班族与日常流媒体浏览</td>
+        <td><a class="brand-btn" href="https://sswdh.gcvipaff.com/#/?code=8N1mSmYo" target="_blank" rel="noopener noreferrer sponsored nofollow">前往官网 →</a></td>
+      </tr>
+      <tr>
+        <td><span class="brand-rank">16</span></td>
+        <td class="brand-name"><a href="comparisons/tiaotiaoyu-accelerator.html">跳跳鱼加速器</a></td>
+        <td><span class="price-tag">¥11.4/月起 (6折)</span></td>
+        <td><span class="traffic-tag">不限流量上限</span></td>
+        <td>原价¥19/月 · 包年折后¥8/月</td>
+        <td><span class="badge" style="background:var(--c-pink); color:#fff; border-color:var(--c-pink);">不限流量 · 专属福利</span></td>
+        <td>新购/续费永久 6 折；邀请双方各得 1 天 VIP + 好友购 VIP 返 1/3 时长可累计（单设备限登）</td>
+        <td><a class="brand-btn" href="https://www.ttyjsq.com/?code=XCPE7CZT" target="_blank" rel="noopener noreferrer sponsored nofollow">6 折直达 →</a></td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+    <p class="brand-note">数据核查日期：2026-12-12（参考起步价格与月度入门流量整理，实际套餐与汇率以各品牌官网实时展示为准）。</p>
+  
+      </section>
+
+      <section class="section-block" aria-labelledby="matrix-h2">
+        <div class="section-head">
+          <h2 id="matrix-h2">知识库栏目索引矩阵</h2>
+          <a href="categories/index.html">查看 6 个主题分类 →</a>
+        </div>
+        <div class="matrix-grid">
+          <div class="matrix-box">
+            <div class="matrix-head">
+              <h3><a href="comparisons/index.html">推荐与比较</a></h3>
+              <span class="badge">选型核心</span>
+            </div>
+            <p class="matrix-desc">围绕首先梯子推荐建立透明可复核的五维评估标准与付费周期对比。</p>
+            <ul class="matrix-links">
+              <li><a href="comparisons/first-selection-evaluation-framework.html">首先梯子推荐：理性评估跨境网络服务的五个核心维度</a></li>
+              <li><a href="comparisons/monthly-vs-annual-plan-comparison.html">按月订阅与按年套餐怎么选？成本、试错与稳定性对比</a></li>
+            </ul>
+          </div>
+
+          <div class="matrix-box">
+            <div class="matrix-head">
+              <h3><a href="knowledge/index.html">知识库</a></h3>
+              <span class="badge">基础原理</span>
+            </div>
+            <p class="matrix-desc">沉淀长期有效的传输协议、规则分流、加密 DNS 与隐私保护基础条目。</p>
+            <ul class="matrix-links">
+              <li><a href="knowledge/proxy-protocols-explained.html">常见代理传输协议入门：原理、适用场景与演进脉络</a></li>
+              <li><a href="knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 解析机制说明</a></li>
+              <li><a href="knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查清单</a></li>
+            </ul>
+          </div>
+
+          <div class="matrix-box">
+            <div class="matrix-head">
+              <h3><a href="guides/index.html">使用教程</a></h3>
+              <span class="badge">实操排障</span>
+            </div>
+            <p class="matrix-desc">面向实际部署与日常排障，提供可按步复现的配置手册与排障清单。</p>
+            <ul class="matrix-links">
+              <li><a href="guides/multi-platform-client-setup-guide.html">多平台客户端通用配置指南：下载校验到规则分流</a></li>
+              <li><a href="guides/connection-troubleshooting-guide.html">常见连接异常分层排查手册：连不上与延迟高处理</a></li>
+            </ul>
+          </div>
+
+          <div class="matrix-box">
+            <div class="matrix-head">
+              <h3><a href="blog/index.html">博客与归档</a></h3>
+              <span class="badge badge-muted">维护动态</span>
+            </div>
+            <p class="matrix-desc">记录站点内容核查周期、修订原则与全站近期更新时间线。</p>
+            <ul class="matrix-links">
+              <li><a href="blog/knowledge-base-update-methodology.html">我们如何维护跨境网络知识库：核查周期与修订原则</a></li>
+              <li><a href="blog/index.html">按更新时间浏览全部文章归档（含分页）</a></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="feed-h2">
+        <div class="section-head">
+          <h2 id="feed-h2">近期更新记录</h2>
+          <a href="blog/index.html">完整时间线 →</a>
+        </div>
+        <div class="feed-list">
+          
+            <div class="feed-row">
+              <span class="feed-date">2026-12-11</span>
+              <span><a class="badge badge-muted" href="blog/index.html">博客文章</a></span>
+              <a class="feed-title" href="blog/knowledge-base-update-methodology.html">我们如何维护跨境网络知识库：信息核查周期与内容修订原则</a>
+              <span class="feed-time">4 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-10</span>
+              <span><a class="badge badge-muted" href="comparisons/index.html">推荐与比较</a></span>
+              <a class="feed-title" href="comparisons/first-selection-evaluation-framework.html">首先梯子推荐：理性评估跨境网络服务的五个核心维度</a>
+              <span class="feed-time">6 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-10</span>
+              <span><a class="badge badge-muted" href="guides/index.html">使用教程</a></span>
+              <a class="feed-title" href="guides/connection-troubleshooting-guide.html">常见连接异常分层排查手册：连不上、延迟高与订阅失败处理</a>
+              <span class="feed-time">5 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-09</span>
+              <span><a class="badge badge-muted" href="knowledge/index.html">知识库</a></span>
+              <a class="feed-title" href="knowledge/proxy-protocols-explained.html">常见代理传输协议入门：原理、适用场景与演进脉络</a>
+              <span class="feed-time">6 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-09</span>
+              <span><a class="badge badge-muted" href="guides/index.html">使用教程</a></span>
+              <a class="feed-title" href="guides/multi-platform-client-setup-guide.html">多平台客户端通用配置指南：从下载校验到规则分流启用</a>
+              <span class="feed-time">5 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-08</span>
+              <span><a class="badge badge-muted" href="knowledge/index.html">知识库</a></span>
+              <a class="feed-title" href="knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查清单：无日志声明、DNS 泄漏与客户端校验</a>
+              <span class="feed-time">5 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-07</span>
+              <span><a class="badge badge-muted" href="knowledge/index.html">知识库</a></span>
+              <a class="feed-title" href="knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 解析机制说明：为什么规则模式更适合日常使用</a>
+              <span class="feed-time">5 分钟</span>
+            </div>
+            <div class="feed-row">
+              <span class="feed-date">2026-12-06</span>
+              <span><a class="badge badge-muted" href="comparisons/index.html">推荐与比较</a></span>
+              <a class="feed-title" href="comparisons/monthly-vs-annual-plan-comparison.html">按月订阅与按年套餐怎么选？成本、试错与稳定性对比分析</a>
+              <span class="feed-time">5 分钟</span>
+            </div>
+        </div>
+      </section>
+
+      <section class="section-block" aria-labelledby="home-faq-h2">
+        <div class="section-head">
+          <h2 id="home-faq-h2">关于本站的常见问题</h2>
+          <a href="about.html">了解更多 →</a>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>OpenTizi 知识库主要提供哪些内容？</summary>
+            <p>围绕跨境网络与代理服务主题整理基础概念与协议说明、多平台客户端使用教程、故障排查手册，以及围绕首先梯子推荐展开的客观选型维度与套餐对比方法。</p>
+          </details>
+          <details class="faq-item">
+            <summary>站内文章如何保证时效性准确？</summary>
+            <p>每篇文章均标注发布日期与最近更新日期，并在文末提供参考来源及核查时间，按季度对教程与比较栏目进行复核修订。</p>
+          </details>
+        </div>
+      </section>
+    
+        </main>
+
+        <footer class="workspace-footer">
+          <div class="workspace-footer-inner">
+            <span>© 2026 OpenTizi 知识库 (opentizi.blog) · 纯 HTML + 原生 CSS 知识库文档框架</span>
+            <div class="workspace-footer-links">
+              <a href="about.html">关于本站</a>
+              <a href="contact.html">联系与反馈</a>
+              <a href="privacy.html">隐私说明</a>
+              <a href="sitemap.xml">站点地图</a>
+              <a href="llms.txt">LLMs 索引</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    
+  </body>
+</html>

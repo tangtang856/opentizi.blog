@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="连接故障多彩四层排查路径图">
+  <rect width="1200" height="630" fill="#fdfcff" />
+  <rect x="52" y="52" width="1096" height="526" rx="16" fill="#ffffff" stroke="#e9e3f5" stroke-width="2" />
+  <text x="96" y="122" font-family="monospace" font-size="16" font-weight="800" fill="#7c3aed">SECTION 03 · TROUBLESHOOTING</text>
+  <text x="96" y="168" font-family="sans-serif" font-size="36" font-weight="800" fill="#1e1b4b">连接异常四层排查清单</text>
+  <g transform="translate(96, 214)">
+    <rect width="1008" height="68" rx="10" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2" />
+    <text x="28" y="42" font-family="sans-serif" font-size="19" font-weight="700" fill="#be185d">L1 本地网络与代理冲突：关闭多余 VPN、加速器及旧浏览器扩展</text>
+    <rect y="84" width="1008" height="68" rx="10" fill="#fff7ed" stroke="#fed7aa" stroke-width="2" />
+    <text x="28" y="126" font-family="sans-serif" font-size="19" font-weight="700" fill="#c2410c">L2 系统时钟自动同步：避免时间偏差超过 60 秒引发加密握手失败</text>
+    <rect y="168" width="1008" height="68" rx="10" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
+    <text x="28" y="210" font-family="sans-serif" font-size="19" font-weight="700" fill="#047857">L3 订阅与 DNS 缓存刷新：核对套餐有效期、手动更新订阅与规则集</text>
+    <rect y="252" width="1008" height="68" rx="10" fill="#f0f9ff" stroke="#bae6fd" stroke-width="2" />
+    <text x="28" y="294" font-family="sans-serif" font-size="19" font-weight="700" fill="#0369a1">L4 节点与传输协议对照：区分单节点晚高峰抖动与网络 UDP 限速</text>
+  </g>
+</svg>

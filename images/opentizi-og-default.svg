@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="OpenTizi 多彩知识库总览图">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fdf2f8" />
+      <stop offset="33%" stop-color="#fff7ed" />
+      <stop offset="66%" stop-color="#ecfdf5" />
+      <stop offset="100%" stop-color="#f0f9ff" />
+    </linearGradient>
+    <linearGradient id="rb" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="25%" stop-color="#f97316" />
+      <stop offset="50%" stop-color="#10b981" />
+      <stop offset="75%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="48" y="48" width="1104" height="534" rx="18" fill="#ffffff" stroke="#e9e3f5" stroke-width="2" />
+  <rect x="48" y="48" width="1104" height="10" rx="5" fill="url(#rb)" />
+  <rect x="48" y="58" width="256" height="524" fill="#faf7ff" />
+  <rect x="80" y="96" width="160" height="32" rx="16" fill="url(#rb)" />
+  <text x="160" y="117" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="800" fill="#ffffff">OPENTIZI DOCS</text>
+  <rect x="80" y="154" width="192" height="34" rx="8" fill="#fdf2f8" stroke="#fbcfe8" />
+  <text x="96" y="177" font-family="sans-serif" font-size="15" font-weight="700" fill="#db2777">● 推荐与比较</text>
+  <rect x="80" y="202" width="192" height="34" rx="8" fill="#f0f9ff" stroke="#bae6fd" />
+  <text x="96" y="225" font-family="sans-serif" font-size="15" font-weight="700" fill="#0284c7">● 知识库原理</text>
+  <rect x="80" y="250" width="192" height="34" rx="8" fill="#ecfdf5" stroke="#a7f3d0" />
+  <text x="96" y="273" font-family="sans-serif" font-size="15" font-weight="700" fill="#059669">● 使用教程</text>
+  <rect x="80" y="298" width="192" height="34" rx="8" fill="#fff7ed" stroke="#fed7aa" />
+  <text x="96" y="321" font-family="sans-serif" font-size="15" font-weight="700" fill="#ea580c">● 博客与归档</text>
+  <text x="360" y="152" font-family="monospace" font-size="18" font-weight="800" fill="#7c3aed">OPENTIZI.BLOG · COLORFUL KB</text>
+  <text x="360" y="218" font-family="sans-serif" font-size="44" font-weight="800" fill="#1e1b4b">结构化知识库与选型手册</text>
+  <text x="360" y="268" font-family="sans-serif" font-size="22" fill="#3b3763">概念说明 · 首先梯子推荐评估 · 多端配置 · 排障清单</text>
+  <rect x="360" y="324" width="232" height="176" rx="14" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2" />
+  <rect x="360" y="324" width="232" height="10" rx="5" fill="#ec4899" />
+  <text x="382" y="380" font-family="sans-serif" font-size="22" font-weight="800" fill="#be185d">先懂原理</text>
+  <text x="382" y="420" font-family="sans-serif" font-size="15" fill="#3b3763">协议 / 分流 / DNS</text>
+  <rect x="612" y="324" width="232" height="176" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="2" />
+  <rect x="612" y="324" width="232" height="10" rx="5" fill="#10b981" />
+  <text x="634" y="380" font-family="sans-serif" font-size="22" font-weight="800" fill="#047857">理性选型</text>
+  <text x="634" y="420" font-family="sans-serif" font-size="15" fill="#3b3763">五维评估 / 周期对比</text>
+  <rect x="864" y="324" width="232" height="176" rx="14" fill="#f0f9ff" stroke="#bae6fd" stroke-width="2" />
+  <rect x="864" y="324" width="232" height="10" rx="5" fill="#0ea5e9" />
+  <text x="886" y="380" font-family="sans-serif" font-size="22" font-weight="800" fill="#0369a1">稳定排障</text>
+  <text x="886" y="420" font-family="sans-serif" font-size="15" fill="#3b3763">多端配置 / 四层排查</text>
+</svg>

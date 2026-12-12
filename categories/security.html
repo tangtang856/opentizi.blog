@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>安全与隐私保护分类归档 | OpenTizi 知识库</title>
+    <meta name="description" content="探讨无日志声明核查、DNS 泄漏防护、客户端来源校验与账号安全管理。" />
+    <link rel="canonical" href="https://opentizi.blog/categories/security.html" />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="OpenTizi 知识库" />
+    <meta property="og:title" content="安全与隐私保护分类归档 | OpenTizi 知识库" />
+    <meta property="og:description" content="探讨无日志声明核查、DNS 泄漏防护、客户端来源校验与账号安全管理。" />
+    <meta property="og:url" content="https://opentizi.blog/categories/security.html" />
+    <meta property="og:image" content="https://opentizi.blog/images/opentizi-og-default.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="../css/style.css" />
+
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳转到主要内容</a>
+    <div class="app-shell">
+      <aside class="left-rail" aria-label="侧边知识库导航">
+        
+    <a class="rail-brand" href="../index.html" aria-label="OpenTizi 知识库首页">
+      <img src="../favicon.svg" alt="" width="30" height="30" />
+      <span class="rail-brand-text">
+        <span class="rail-brand-name">OpenTizi 知识库</span>
+        <span class="rail-brand-domain">opentizi.blog</span>
+      </span>
+    </a>
+
+    <a class="rail-search-link" href="../search.html">
+      <span>站内搜索文档...</span>
+      <span class="rail-search-kbd">检索</span>
+    </a>
+
+    <nav class="rail-nav" aria-label="知识库目录树">
+      <div>
+        <p class="rail-group-title">概览</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../index.html"><span>首页概览</span></a></li>
+          <li><a class="rail-link is-active" href="../categories/index.html"><span>全部分类归档</span><span class="rail-count">6</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">推荐与比较</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../comparisons/index.html"><span>推荐与比较总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="../comparisons/first-selection-evaluation-framework.html">首先梯子推荐五维框架</a></li>
+          <li><a class="rail-link rail-sub" href="../comparisons/monthly-vs-annual-plan-comparison.html">月付 vs 年付套餐对比</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">知识库</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../knowledge/index.html"><span>知识库总览</span><span class="rail-count">3</span></a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/proxy-protocols-explained.html">代理传输协议入门</a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 机制</a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">使用教程</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../guides/index.html"><span>使用教程总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="../guides/multi-platform-client-setup-guide.html">多平台客户端配置</a></li>
+          <li><a class="rail-link rail-sub" href="../guides/connection-troubleshooting-guide.html">连接异常分层排查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">博客与站点</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../blog/index.html"><span>博客与全站时间线</span><span class="rail-count">8</span></a></li>
+          <li><a class="rail-link" href="../about.html"><span>关于本站</span></a></li>
+          <li><a class="rail-link" href="../contact.html"><span>联系与反馈</span></a></li>
+          <li><a class="rail-link" href="../privacy.html"><span>隐私说明</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  
+      </aside>
+
+      <div class="workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <details class="mobile-drawer">
+              <summary aria-label="打开知识库导航菜单">☰ 目录</summary>
+              <div class="mobile-drawer-panel">
+                
+    <a class="rail-brand" href="../index.html" aria-label="OpenTizi 知识库首页">
+      <img src="../favicon.svg" alt="" width="30" height="30" />
+      <span class="rail-brand-text">
+        <span class="rail-brand-name">OpenTizi 知识库</span>
+        <span class="rail-brand-domain">opentizi.blog</span>
+      </span>
+    </a>
+
+    <a class="rail-search-link" href="../search.html">
+      <span>站内搜索文档...</span>
+      <span class="rail-search-kbd">检索</span>
+    </a>
+
+    <nav class="rail-nav" aria-label="知识库目录树">
+      <div>
+        <p class="rail-group-title">概览</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../index.html"><span>首页概览</span></a></li>
+          <li><a class="rail-link is-active" href="../categories/index.html"><span>全部分类归档</span><span class="rail-count">6</span></a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">推荐与比较</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../comparisons/index.html"><span>推荐与比较总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="../comparisons/first-selection-evaluation-framework.html">首先梯子推荐五维框架</a></li>
+          <li><a class="rail-link rail-sub" href="../comparisons/monthly-vs-annual-plan-comparison.html">月付 vs 年付套餐对比</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">知识库</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../knowledge/index.html"><span>知识库总览</span><span class="rail-count">3</span></a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/proxy-protocols-explained.html">代理传输协议入门</a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/routing-rules-and-dns-basics.html">分流规则与 DNS 机制</a></li>
+          <li><a class="rail-link rail-sub" href="../knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">使用教程</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../guides/index.html"><span>使用教程总览</span><span class="rail-count">2</span></a></li>
+          <li><a class="rail-link rail-sub" href="../guides/multi-platform-client-setup-guide.html">多平台客户端配置</a></li>
+          <li><a class="rail-link rail-sub" href="../guides/connection-troubleshooting-guide.html">连接异常分层排查</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="rail-group-title">博客与站点</p>
+        <ul class="rail-list">
+          <li><a class="rail-link" href="../blog/index.html"><span>博客与全站时间线</span><span class="rail-count">8</span></a></li>
+          <li><a class="rail-link" href="../about.html"><span>关于本站</span></a></li>
+          <li><a class="rail-link" href="../contact.html"><span>联系与反馈</span></a></li>
+          <li><a class="rail-link" href="../privacy.html"><span>隐私说明</span></a></li>
+        </ul>
+      </div>
+    </nav>
+  
+              </div>
+            </details>
+            <nav class="breadcrumbs" aria-label="面包屑导航">
+              <ol><li><a href="../index.html">首页</a></li><li><a href="index.html">分类归档</a></li><li><span aria-current="page">安全与隐私保护</span></li></ol>
+            </nav>
+          </div>
+          <div class="topbar-right">
+            <details class="contact-popover">
+              <summary class="contact-trigger" aria-label="展开官方联络方式">✉ 联络我们</summary>
+              <div class="contact-panel" role="dialog" aria-label="官方联络方式">
+                <div class="contact-panel-head">
+                  <p class="contact-panel-title">官方联络与商务合作</p>
+                  <p class="contact-panel-sub">品牌收录评测 · 渠道商务合作 · 数据勘误与读者咨询，通常 24 小时内回复。</p>
+                </div>
+                <div class="contact-channels">
+                  <a class="contact-btn contact-btn-gmail" href="mailto:xintangtang888@gmail.com">
+                    <span class="contact-btn-info">
+                      <span class="contact-btn-label">Gmail 官方邮箱</span>
+                      <span class="contact-btn-val">xintangtang888@gmail.com</span>
+                    </span>
+                    <span class="contact-btn-go">发邮件 →</span>
+                  </a>
+                  <a class="contact-btn contact-btn-tlg" href="https://t.me/xintangtang" target="_blank" rel="noopener noreferrer">
+                    <span class="contact-btn-info">
+                      <span class="contact-btn-label">Telegram 即时沟通</span>
+                      <span class="contact-btn-val">@xintangtang</span>
+                    </span>
+                    <span class="contact-btn-go">去对话 →</span>
+                  </a>
+                </div>
+                <div class="contact-panel-foot">
+                  <span>OpenTizi 知识库编辑组</span>
+                  <a href="../contact.html">完整联络说明 →</a>
+                </div>
+              </div>
+            </details>
+            <form class="topbar-search" action="../search.html" method="get" role="search">
+            <label for="top-q" class="skip-link">站内搜索</label>
+            <input id="top-q" type="search" name="q" placeholder="搜索协议、分流、首先梯子推荐..." />
+            <button type="submit">检索</button>
+          </form>
+          </div>
+        </header>
+
+        <main id="main-content" class="page-main">
+          
+        <header class="doc-header">
+          <span class="kicker">CATEGORY · SECURITY</span>
+          <h1>安全与隐私保护</h1>
+          <p class="lead" style="margin-bottom:0;">探讨无日志声明核查、DNS 泄漏防护、客户端来源校验与账号安全管理。</p>
+        </header>
+        <div class="grid-2">
+          
+    <article class="doc-card">
+      <a class="doc-card-media" href="../knowledge/privacy-and-dns-leak-checklist.html" tabindex="-1" aria-hidden="true">
+        <img src="../images/knowledge-base-overview.svg" alt="隐私保护与安全核查要点示意图" width="1200" height="630" loading="lazy" />
+      </a>
+      <div class="doc-card-body">
+        <div class="doc-card-meta">
+          <a class="badge" href="../knowledge/index.html">知识库</a>
+          <a class="badge badge-muted" href="../categories/security.html">安全与隐私保护</a>
+        </div>
+        <h2 class="doc-card-title"><a href="../knowledge/privacy-and-dns-leak-checklist.html">隐私保护与安全核查清单：无日志声明、DNS 泄漏与客户端校验</a></h2>
+        <p class="doc-card-excerpt">坚持官方渠道下载客户端、妥善保管订阅链接并完成基础 DNS 泄漏核查，可以规避绝大多数常见使用风险。</p>
+        <div class="doc-card-foot">
+          <span>更新于 2026-12-08</span>
+          <span>约 5 分钟</span>
+        </div>
+      </div>
+    </article>
+        </div>
+      
+        </main>
+
+        <footer class="workspace-footer">
+          <div class="workspace-footer-inner">
+            <span>© 2026 OpenTizi 知识库 (opentizi.blog) · 纯 HTML + 原生 CSS 知识库文档框架</span>
+            <div class="workspace-footer-links">
+              <a href="../about.html">关于本站</a>
+              <a href="../contact.html">联系与反馈</a>
+              <a href="../privacy.html">隐私说明</a>
+              <a href="../sitemap.xml">站点地图</a>
+              <a href="../llms.txt">LLMs 索引</a>
+            </div>
+          </div>
+        </footer>
+      </div>
+    </div>
+    
+  </body>
+</html>
